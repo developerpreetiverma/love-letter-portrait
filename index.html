@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07050c" />
+    <meta name="description" content="I love you in many languages, written until the words become a photo." />
+    <title>Love Letter Portrait</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 27C4 19 3 12 6 8c3-3 8-2 10 2 2-4 7-5 10-2 3 4 2 11-10 19z' fill='%23f7a8d8'/></svg>" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene" role="img" aria-label="The words I love you in many languages, zooming out until they form a portrait"></canvas>
+    <p id="line"></p>
+    <div id="tag" hidden><b></b><span></span></div>
+    <div id="bar">
+      <button id="replay" type="button">Replay</button>
+      <label class="button">Use a photo<input id="photo" type="file" accept="image/*" /></label>
+      <button id="save" type="button">Save picture</button>
+    </div>
+    <p id="status" role="status"></p>
+    <p id="fallback" hidden>This animation needs WebGL 2, which is turned off or missing in this browser.</p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
