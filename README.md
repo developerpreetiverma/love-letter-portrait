@@ -2,6 +2,8 @@
 
 "I love you" written exactly 7,000 times, in 64 languages. Zoom out and the words become a photo.
 
+Try it live: https://developerpreetiverma.github.io/love-letter-portrait/
+
 Made by [@commerce2coding](https://www.instagram.com/commerce2coding/) with Three.js and Vite.
 
 ## Run it
